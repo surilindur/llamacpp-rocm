@@ -27,6 +27,7 @@ FAMILIES = {
     "gfx90a": ("gfx90a", "gfx90a"),
     "gfx908": ("gfx908", "gfx908"),
     "gfx906": ("gfx906", "gfx906"),
+    "gfx900": ("gfx900", "gfx900"),
 }
 
 # The only family the self-hosted GPU runners can execute.

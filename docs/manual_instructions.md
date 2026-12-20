@@ -25,6 +25,7 @@ TheRock publishes nightlies at [rocm.nightlies.amd.com/tarball-multi-arch](https
 | gfx90a | `gfx90a` |
 | gfx908 | `gfx908` |
 | gfx906 | `gfx906` |
+| gfx900 | `gfx900` |
 
 Examples (replace the version with the newest file on the index):
 
@@ -178,3 +179,4 @@ Use the mapped architectures in `-DGPU_TARGETS`, not the tarball family name:
 | gfx90a | `gfx90a` | Instinct MI210 |
 | gfx908 | `gfx908` | Instinct MI100 |
 | gfx906 | `gfx906` | Instinct MI50, Radeon VII |
+| gfx900 | `gfx900` | Instinct MI25, RX Vega 64 |
