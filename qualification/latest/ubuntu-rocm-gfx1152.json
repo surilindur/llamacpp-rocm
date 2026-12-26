@@ -1,21 +1,21 @@
 {
   "schema_version": 2,
   "kind": "qualification_record",
-  "generated_at": "2026-12-25T20:31:02Z",
+  "generated_at": "2026-12-26T20:11:41Z",
   "build": {
-    "build_id": "llama-ubuntu-rocm-gfx1152-x64.zip@51652371599",
+    "build_id": "llama-ubuntu-rocm-gfx1152-x64.zip@51834589682",
     "artifact": "llama-ubuntu-rocm-gfx1152-x64.zip",
     "os": "ubuntu",
     "gfx_family": "gfx1152",
     "gpu_targets": [
       "gfx1152"
     ],
-    "rocm_version": "10.4.0a20261224",
-    "upstream_sha": "9c6a37dab2ee86d34a054ec69a984fc26c108d56",
+    "rocm_version": "10.4.0a20261225",
+    "upstream_sha": "0376b39f91ade6d482b3a863771cb18114c6fa9e",
     "release_tag": null,
     "hardware_validated": false,
     "hardware_gfx_target": null,
-    "run_id": "51652371599",
+    "run_id": "51834589682",
     "run_attempt": "1",
     "runner_env": null
   },
@@ -51,7 +51,7 @@
           "details": {
             "missing": [],
             "files": 393,
-            "bytes": 2700600600
+            "bytes": 2691166597
           }
         },
         {
@@ -67,7 +67,7 @@
             "exists": true,
             "targets": 1,
             "min_bytes": 16777216,
-            "bytes": 122163632
+            "bytes": 122116720
           }
         },
         {
@@ -76,11 +76,11 @@
           "tier": "tier0",
           "status": "pass",
           "gating": true,
-          "duration_ms": 1607,
+          "duration_ms": 1615,
           "error": null,
           "details": {
             "binary": "libggml-hip.so",
-            "bytes_scanned": 122163632,
+            "bytes_scanned": 122116720,
             "bundle_magic_count": 163,
             "expected_count": 1,
             "present_count": 1,
@@ -183,7 +183,7 @@
           "tier": "tier0",
           "status": "pass",
           "gating": true,
-          "duration_ms": 190,
+          "duration_ms": 189,
           "error": null,
           "details": {
             "glibc_required": "2.34",
@@ -199,7 +199,7 @@
               "libamd_comgr.so.3.5.0": "2.27",
               "libamdhip64.so": "2.17",
               "libamdhip64.so.7": "2.17",
-              "libamdhip64.so.7.19.26512-0000000": "2.17",
+              "libamdhip64.so.7.19.26514-0000000": "2.17",
               "libclang-cpp.so": "2.14",
               "libclang-cpp.so.24.0git": "2.14",
               "libggml-base.so": "2.29",
@@ -335,7 +335,7 @@
           "tier": "tier0",
           "status": "pass",
           "gating": true,
-          "duration_ms": 115,
+          "duration_ms": 117,
           "error": null,
           "details": {
             "leaked": {},
@@ -348,7 +348,7 @@
           "tier": "tier0",
           "status": "pass",
           "gating": true,
-          "duration_ms": 135,
+          "duration_ms": 143,
           "error": null,
           "details": {
             "returncode": 0,
@@ -363,17 +363,17 @@
           "tier": "tier0",
           "status": "pass",
           "gating": true,
-          "duration_ms": 122,
+          "duration_ms": 129,
           "error": null,
           "details": {
-            "archive_upstream_sha": "9c6a37dab2ee86d34a054ec69a984fc26c108d56",
-            "expected_upstream_sha": "9c6a37dab2ee86d34a054ec69a984fc26c108d56",
-            "archive_rocm_version": "10.4.0a20261224",
-            "expected_rocm_version": "10.4.0a20261224",
+            "archive_upstream_sha": "0376b39f91ade6d482b3a863771cb18114c6fa9e",
+            "expected_upstream_sha": "0376b39f91ade6d482b3a863771cb18114c6fa9e",
+            "archive_rocm_version": "10.4.0a20261225",
+            "expected_rocm_version": "10.4.0a20261225",
             "version_returncode": 0,
-            "version_output": "version: 1.2.0-dev (build 13702, commit 9c6a37dab)\nbuilt with Clang 24.0.0 for Linux",
-            "binary_commit": "9c6a37dab",
-            "binary_build_number": 13702,
+            "version_output": "version: 1.2.0-dev (build 13712, commit 0376b39f9)\nbuilt with Clang 24.0.0 for Linux",
+            "binary_commit": "0376b39f9",
+            "binary_build_number": 13712,
             "compared": [
               "archive commit",
               "archive ROCm version",
@@ -435,14 +435,14 @@
     "hardware_validated": []
   },
   "versions": {
-    "rocm_nightly": "10.4.0a20261224",
-    "llamacpp_commit": "9c6a37dab2ee86d34a054ec69a984fc26c108d56",
-    "binary_reports_commit": "9c6a37dab",
-    "binary_reports_build": 13702
+    "rocm_nightly": "10.4.0a20261225",
+    "llamacpp_commit": "0376b39f91ade6d482b3a863771cb18114c6fa9e",
+    "binary_reports_commit": "0376b39f9",
+    "binary_reports_build": 13712
   },
   "bundle": {
     "files": 393,
-    "bytes": 2700600600,
+    "bytes": 2691166597,
     "manifest": [
       [
         "LICENSE",
@@ -450,107 +450,107 @@
       ],
       [
         "ggml-rpc-server",
-        201928
+        200408
       ],
       [
         "libLLVM.so",
-        132736832
+        132925248
       ],
       [
         "libLLVM.so.24.0git",
-        132736832
+        132925248
       ],
       [
         "libamd_comgr.so",
-        200096752
+        197610920
       ],
       [
         "libamd_comgr.so.3",
-        200096752
+        197610920
       ],
       [
         "libamd_comgr.so.3.5.0",
-        200096752
+        197610920
       ],
       [
         "libamdhip64.so",
-        7078440
+        7084120
       ],
       [
         "libamdhip64.so.7",
-        7078440
+        7084120
       ],
       [
-        "libamdhip64.so.7.19.26512-0000000",
-        7078440
+        "libamdhip64.so.7.19.26514-0000000",
+        7084120
       ],
       [
         "libclang-cpp.so",
-        125362824
+        123699416
       ],
       [
         "libclang-cpp.so.24.0git",
-        125362824
+        123699416
       ],
       [
         "libggml-base.so",
-        985936
+        985960
       ],
       [
         "libggml-base.so.1",
-        985936
+        985960
       ],
       [
         "libggml-base.so.1.3.0",
-        985936
+        985960
       ],
       [
         "libggml-cpu.so",
-        1172952
+        1173152
       ],
       [
         "libggml-cpu.so.1",
-        1172952
+        1173152
       ],
       [
         "libggml-cpu.so.1.3.0",
-        1172952
+        1173152
       ],
       [
         "libggml-hip.so",
-        122163632
+        122116720
       ],
       [
         "libggml-hip.so.1",
-        122163632
+        122116720
       ],
       [
         "libggml-hip.so.1.3.0",
-        122163632
+        122116720
       ],
       [
         "libggml-rpc.so",
-        350816
+        350808
       ],
       [
         "libggml-rpc.so.1",
-        350816
+        350808
       ],
       [
         "libggml-rpc.so.1.3.0",
-        350816
+        350808
       ],
       [
         "libggml.so",
-        46832
+        45784
       ],
       [
         "libggml.so.1",
-        46832
+        45784
       ],
       [
         "libggml.so.1.3.0",
-        46832
+        45784
       ],
       [
         "libhipblas.so",
@@ -566,59 +566,59 @@
       ],
       [
         "libhipblaslt.so",
-        4694912
+        4703104
       ],
       [
         "libhipblaslt.so.1",
-        4694912
+        4703104
       ],
       [
         "libhipblaslt.so.1.5",
-        4694912
+        4703104
       ],
       [
         "libhsa-runtime64.so",
-        4728944
+        4728288
       ],
       [
         "libhsa-runtime64.so.1",
-        4728944
+        4728288
       ],
       [
         "libhsa-runtime64.so.1.22.0",
-        4728944
+        4728288
       ],
       [
         "libllama-batched-bench-impl.so",
-        39568
+        39640
       ],
       [
         "libllama-bench-impl.so",
-        489848
+        492216
       ],
       [
         "libllama-cli-impl.so",
-        264584
+        262736
       ],
       [
         "libllama-common.so",
-        20967688
+        20960632
       ],
       [
         "libllama-common.so.1",
-        20967688
+        20960632
       ],
       [
         "libllama-common.so.1.2.0",
-        20967688
+        20960632
       ],
       [
         "libllama-completion-impl.so",
-        141520
+        140952
       ],
       [
         "libllama-fit-params-impl.so",
-        35016
+        35096
       ],
       [
         "libllama-perplexity-impl.so",
@@ -630,59 +630,59 @@
       ],
       [
         "libllama-server-impl.so",
-        22993640
+        23021240
       ],
       [
         "libllama.so",
-        6079968
+        6078528
       ],
       [
         "libllama.so.1",
-        6079968
+        6078528
       ],
       [
         "libllama.so.1.2.0",
-        6079968
+        6078528
       ],
       [
         "libmtmd.so",
-        3375984
+        3374528
       ],
       [
         "libmtmd.so.1",
-        3375984
+        3374528
       ],
       [
         "libmtmd.so.1.2.0",
-        3375984
+        3374528
       ],
       [
         "libomp.so",
-        1252368
+        1251944
       ],
       [
         "liborigami.so",
-        1055384
+        1054032
       ],
       [
         "liborigami.so.1",
-        1055384
+        1054032
       ],
       [
         "liborigami.so.1.0",
-        1055384
+        1054032
       ],
       [
         "librocblas.so",
-        28078976
+        28087168
       ],
       [
         "librocblas.so.5",
-        28078976
+        28087168
       ],
       [
         "librocblas.so.5.10",
-        28078976
+        28087168
       ],
       [
         "librocm_kpack.so",
@@ -754,27 +754,27 @@
       ],
       [
         "librocroller.so",
-        233483176
+        233627544
       ],
       [
         "librocroller.so.1",
-        233483176
+        233627544
       ],
       [
         "librocroller.so.1.0.0",
-        233483176
+        233627544
       ],
       [
         "librocsolver.so",
-        34468736
+        34534272
       ],
       [
         "librocsolver.so.0",
-        34468736
+        34534272
       ],
       [
         "librocsolver.so.0.15",
-        34468736
+        34534272
       ],
       [
         "libroctx64.so",
@@ -790,23 +790,23 @@
       ],
       [
         "libtensilelite-host.so",
-        7963448
+        7975392
       ],
       [
         "libtensilelite-host.so.1",
-        7963448
+        7975392
       ],
       [
         "libtensilelite-host.so.1.0",
-        7963448
+        7975392
       ],
       [
         "llama",
-        198488
+        196176
       ],
       [
         "llama-batched",
-        41200
+        41280
       ],
       [
         "llama-batched-bench",
@@ -826,11 +826,11 @@
       ],
       [
         "llama-convert-llama2c-to-ggml",
-        57800
+        57880
       ],
       [
         "llama-cvector-generator",
-        78744
+        78816
       ],
       [
         "llama-debug",
@@ -838,23 +838,23 @@
       ],
       [
         "llama-diffusion-cli",
-        113008
+        112992
       ],
       [
         "llama-embedding",
-        55032
+        55104
       ],
       [
         "llama-eval-callback",
-        33008
+        33080
       ],
       [
         "llama-export-lora",
-        70840
+        70912
       ],
       [
         "llama-finetune",
-        33280
+        33352
       ],
       [
         "llama-fit-params",
@@ -862,11 +862,11 @@
       ],
       [
         "llama-gemma3-cli",
-        9400
+        9472
       ],
       [
         "llama-gen-docs",
-        45256
+        45336
       ],
       [
         "llama-gguf",
@@ -874,15 +874,15 @@
       ],
       [
         "llama-gguf-hash",
-        85360
+        85440
       ],
       [
         "llama-gguf-split",
-        37928
+        38008
       ],
       [
         "llama-idle",
-        34600
+        34672
       ],
       [
         "llama-imatrix",
@@ -890,47 +890,47 @@
       ],
       [
         "llama-llava-cli",
-        9400
+        9472
       ],
       [
         "llama-lookahead",
-        50592
+        50672
       ],
       [
         "llama-lookup",
-        44968
+        45040
       ],
       [
         "llama-lookup-create",
-        31656
+        31728
       ],
       [
         "llama-lookup-merge",
-        14224
+        14296
       ],
       [
         "llama-lookup-stats",
-        37592
+        37672
       ],
       [
         "llama-minicpmv-cli",
-        9400
+        9472
       ],
       [
         "llama-mtmd-cli",
-        82824
+        82720
       ],
       [
         "llama-mtmd-debug",
-        47304
+        47384
       ],
       [
         "llama-parallel",
-        66304
+        66376
       ],
       [
         "llama-passkey",
-        43504
+        43576
       ],
       [
         "llama-perplexity",
@@ -938,7 +938,7 @@
       ],
       [
         "llama-q8dot",
-        14816
+        14896
       ],
       [
         "llama-quantize",
@@ -946,15 +946,15 @@
       ],
       [
         "llama-qwen2vl-cli",
-        9400
+        9472
       ],
       [
         "llama-results",
-        41824
+        41904
       ],
       [
         "llama-retrieval",
-        56728
+        56808
       ],
       [
         "llama-server",
@@ -962,71 +962,71 @@
       ],
       [
         "llama-simple",
-        20024
+        20096
       ],
       [
         "llama-simple-chat",
-        24752
+        24824
       ],
       [
         "llama-speculative",
-        74952
+        75032
       ],
       [
         "llama-speculative-simple",
-        46616
+        46696
       ],
       [
         "llama-tokenize",
-        37200
+        37280
       ],
       [
         "llama-tts",
-        44544
+        43832
       ],
       [
         "llama-vdot",
-        20504
+        20584
       ],
       [
         ".kpack/blas_lib_gfx1152.kpack",
-        5061071
+        5128519
       ],
       [
         ".kpack/fft_lib_gfx1152.kpack",
-        2823
+        2825
       ],
       [
         ".kpack/hiptensor_lib_gfx1152.kpack",
-        37523525
+        38084242
       ],
       [
         ".kpack/miopen_lib_gfx1152.kpack",
-        1593
+        1598
       ],
       [
         ".kpack/rand_lib_gfx1152.kpack",
-        3302582
+        3296504
       ],
       [
         ".kpack/rocalution_lib_gfx1152.kpack",
-        1081813
+        1095728
       ],
       [
         ".kpack/solver_lib_gfx1152.kpack",
-        26927478
+        26805404
       ],
       [
         ".kpack/sparse_lib_gfx1152.kpack",
-        16177503
+        16068099
       ],
       [
         "hipblaslt/library/gfx1152/Kernels.so-000-gfx1152.hsaco",
-        3153448
+        3150376
       ],
       [
         "hipblaslt/library/gfx1152/TensileLibrary_BB_BB_HA_Bias_Aux_SAV_UA_Type_BB_HPA_Contraction_l_Ailk_Bjlk_Cijk_Dijk_gfx1152.co",
-        148725
+        148724
       ],
       [
         "hipblaslt/library/gfx1152/TensileLibrary_BB_BB_HA_Bias_Aux_SAV_UA_Type_BB_HPA_Contraction_l_Ailk_Bjlk_Cijk_Dijk_gfx1152.dat.zlib",
@@ -1034,7 +1034,7 @@
       ],
       [
         "hipblaslt/library/gfx1152/TensileLibrary_BB_BB_HA_Bias_Aux_SAV_UA_Type_BB_HPA_Contraction_l_Ailk_Bljk_Cijk_Dijk_gfx1152.co",
-        225376
+        225375
       ],
       [
         "hipblaslt/library/gfx1152/TensileLibrary_BB_BB_HA_Bias_Aux_SAV_UA_Type_BB_HPA_Contraction_l_Ailk_Bljk_Cijk_Dijk_gfx1152.dat.zlib",
@@ -1042,7 +1042,7 @@
       ],
       [
         "hipblaslt/library/gfx1152/TensileLibrary_BB_BB_HA_Bias_Aux_SAV_UA_Type_BB_HPA_Contraction_l_Alik_Bjlk_Cijk_Dijk_gfx1152.co",
-        263608
+        263609
       ],
       [
         "hipblaslt/library/gfx1152/TensileLibrary_BB_BB_HA_Bias_Aux_SAV_UA_Type_BB_HPA_Contraction_l_Alik_Bjlk_Cijk_Dijk_gfx1152.dat.zlib",
@@ -1058,7 +1058,7 @@
       ],
       [
         "hipblaslt/library/gfx1152/TensileLibrary_BB_BB_HA_Bias_SAV_UA_Type_BB_HPA_Contraction_l_Ailk_Bjlk_Cijk_Dijk_gfx1152.co",
-        143430
+        143438
       ],
       [
         "hipblaslt/library/gfx1152/TensileLibrary_BB_BB_HA_Bias_SAV_UA_Type_BB_HPA_Contraction_l_Ailk_Bjlk_Cijk_Dijk_gfx1152.dat.zlib",
@@ -1074,7 +1074,7 @@
       ],
       [
         "hipblaslt/library/gfx1152/TensileLibrary_BB_BB_HA_Bias_SAV_UA_Type_BB_HPA_Contraction_l_Alik_Bjlk_Cijk_Dijk_gfx1152.co",
-        252281
+        252282
       ],
       [
         "hipblaslt/library/gfx1152/TensileLibrary_BB_BB_HA_Bias_SAV_UA_Type_BB_HPA_Contraction_l_Alik_Bjlk_Cijk_Dijk_gfx1152.dat.zlib",
@@ -1082,7 +1082,7 @@
       ],
       [
         "hipblaslt/library/gfx1152/TensileLibrary_BB_BB_HA_Bias_SAV_UA_Type_BB_HPA_Contraction_l_Alik_Bljk_Cijk_Dijk_gfx1152.co",
-        194794
+        194792
       ],
       [
         "hipblaslt/library/gfx1152/TensileLibrary_BB_BB_HA_Bias_SAV_UA_Type_BB_HPA_Contraction_l_Alik_Bljk_Cijk_Dijk_gfx1152.dat.zlib",
@@ -1098,7 +1098,7 @@
       ],
       [
         "hipblaslt/library/gfx1152/TensileLibrary_BB_SB_HA_Bias_SAV_UA_Type_BS_HPA_Contraction_l_Ailk_Bljk_Cijk_Dijk_gfx1152.co",
-        47821
+        47817
       ],
       [
         "hipblaslt/library/gfx1152/TensileLibrary_BB_SB_HA_Bias_SAV_UA_Type_BS_HPA_Contraction_l_Ailk_Bljk_Cijk_Dijk_gfx1152.dat.zlib",
@@ -1106,7 +1106,7 @@
       ],
       [
         "hipblaslt/library/gfx1152/TensileLibrary_BB_SB_HA_Bias_SAV_UA_Type_BS_HPA_Contraction_l_Alik_Bjlk_Cijk_Dijk_gfx1152.co",
-        41271
+        41265
       ],
       [
         "hipblaslt/library/gfx1152/TensileLibrary_BB_SB_HA_Bias_SAV_UA_Type_BS_HPA_Contraction_l_Alik_Bjlk_Cijk_Dijk_gfx1152.dat.zlib",
@@ -1114,7 +1114,7 @@
       ],
       [
         "hipblaslt/library/gfx1152/TensileLibrary_BB_SB_HA_Bias_SAV_UA_Type_BS_HPA_Contraction_l_Alik_Bljk_Cijk_Dijk_gfx1152.co",
-        31781
+        31777
       ],
       [
         "hipblaslt/library/gfx1152/TensileLibrary_BB_SB_HA_Bias_SAV_UA_Type_BS_HPA_Contraction_l_Alik_Bljk_Cijk_Dijk_gfx1152.dat.zlib",
@@ -1122,7 +1122,7 @@
       ],
       [
         "hipblaslt/library/gfx1152/TensileLibrary_BB_SB_HA_Bias_Type_BS_HPA_Contraction_l_Ailk_Bjlk_Cijk_Dijk_gfx1152.co",
-        20418
+        20415
       ],
       [
         "hipblaslt/library/gfx1152/TensileLibrary_BB_SB_HA_Bias_Type_BS_HPA_Contraction_l_Ailk_Bjlk_Cijk_Dijk_gfx1152.dat.zlib",
@@ -1130,7 +1130,7 @@
       ],
       [
         "hipblaslt/library/gfx1152/TensileLibrary_BB_SB_HA_Bias_Type_BS_HPA_Contraction_l_Ailk_Bljk_Cijk_Dijk_gfx1152.co",
-        17666
+        17664
       ],
       [
         "hipblaslt/library/gfx1152/TensileLibrary_BB_SB_HA_Bias_Type_BS_HPA_Contraction_l_Ailk_Bljk_Cijk_Dijk_gfx1152.dat.zlib",
@@ -1138,7 +1138,7 @@
       ],
       [
         "hipblaslt/library/gfx1152/TensileLibrary_BB_SB_HA_Bias_Type_BS_HPA_Contraction_l_Alik_Bljk_Cijk_Dijk_gfx1152.co",
-        16274
+        16275
       ],
       [
         "hipblaslt/library/gfx1152/TensileLibrary_BB_SB_HA_Bias_Type_BS_HPA_Contraction_l_Alik_Bljk_Cijk_Dijk_gfx1152.dat.zlib",
@@ -1146,7 +1146,7 @@
       ],
       [
         "hipblaslt/library/gfx1152/TensileLibrary_DD_DD_UA_Type_DD_Contraction_l_Ailk_Bjlk_Cijk_Dijk_gfx1152.co",
-        13404
+        13403
       ],
       [
         "hipblaslt/library/gfx1152/TensileLibrary_DD_DD_UA_Type_DD_Contraction_l_Ailk_Bjlk_Cijk_Dijk_gfx1152.dat.zlib",
@@ -1162,7 +1162,7 @@
       ],
       [
         "hipblaslt/library/gfx1152/TensileLibrary_DD_DD_UA_Type_DD_Contraction_l_Alik_Bjlk_Cijk_Dijk_gfx1152.co",
-        13441
+        13439
       ],
       [
         "hipblaslt/library/gfx1152/TensileLibrary_DD_DD_UA_Type_DD_Contraction_l_Alik_Bjlk_Cijk_Dijk_gfx1152.dat.zlib",
@@ -1170,7 +1170,7 @@
       ],
       [
         "hipblaslt/library/gfx1152/TensileLibrary_DD_DD_UA_Type_DD_Contraction_l_Alik_Bljk_Cijk_Dijk_gfx1152.co",
-        13408
+        13406
       ],
       [
         "hipblaslt/library/gfx1152/TensileLibrary_DD_DD_UA_Type_DD_Contraction_l_Alik_Bljk_Cijk_Dijk_gfx1152.dat.zlib",
@@ -1178,7 +1178,7 @@
       ],
       [
         "hipblaslt/library/gfx1152/TensileLibrary_HH_HH_HA_Bias_Aux_SAV_UA_Type_HH_HPA_Contraction_l_Ailk_Bjlk_Cijk_Dijk_gfx1152.co",
-        141076
+        141075
       ],
       [
         "hipblaslt/library/gfx1152/TensileLibrary_HH_HH_HA_Bias_Aux_SAV_UA_Type_HH_HPA_Contraction_l_Ailk_Bjlk_Cijk_Dijk_gfx1152.dat.zlib",
@@ -1186,7 +1186,7 @@
       ],
       [
         "hipblaslt/library/gfx1152/TensileLibrary_HH_HH_HA_Bias_Aux_SAV_UA_Type_HH_HPA_Contraction_l_Ailk_Bljk_Cijk_Dijk_gfx1152.co",
-        188416
+        188415
       ],
       [
         "hipblaslt/library/gfx1152/TensileLibrary_HH_HH_HA_Bias_Aux_SAV_UA_Type_HH_HPA_Contraction_l_Ailk_Bljk_Cijk_Dijk_gfx1152.dat.zlib",
@@ -1194,7 +1194,7 @@
       ],
       [
         "hipblaslt/library/gfx1152/TensileLibrary_HH_HH_HA_Bias_Aux_SAV_UA_Type_HH_HPA_Contraction_l_Alik_Bjlk_Cijk_Dijk_gfx1152.co",
-        246805
+        246806
       ],
       [
         "hipblaslt/library/gfx1152/TensileLibrary_HH_HH_HA_Bias_Aux_SAV_UA_Type_HH_HPA_Contraction_l_Alik_Bjlk_Cijk_Dijk_gfx1152.dat.zlib",
@@ -1210,7 +1210,7 @@
       ],
       [
         "hipblaslt/library/gfx1152/TensileLibrary_HH_HH_HA_Bias_SAV_UA_Type_HH_HPA_Contraction_l_Ailk_Bjlk_Cijk_Dijk_gfx1152.co",
-        136353
+        136395
       ],
       [
         "hipblaslt/library/gfx1152/TensileLibrary_HH_HH_HA_Bias_SAV_UA_Type_HH_HPA_Contraction_l_Ailk_Bjlk_Cijk_Dijk_gfx1152.dat.zlib",
@@ -1218,7 +1218,7 @@
       ],
       [
         "hipblaslt/library/gfx1152/TensileLibrary_HH_HH_HA_Bias_SAV_UA_Type_HH_HPA_Contraction_l_Ailk_Bljk_Cijk_Dijk_gfx1152.co",
-        180160
+        180157
       ],
       [
         "hipblaslt/library/gfx1152/TensileLibrary_HH_HH_HA_Bias_SAV_UA_Type_HH_HPA_Contraction_l_Ailk_Bljk_Cijk_Dijk_gfx1152.dat.zlib",
@@ -1234,7 +1234,7 @@
       ],
       [
         "hipblaslt/library/gfx1152/TensileLibrary_HH_HH_HA_Bias_SAV_UA_Type_HH_HPA_Contraction_l_Alik_Bljk_Cijk_Dijk_gfx1152.co",
-        203083
+        203121
       ],
       [
         "hipblaslt/library/gfx1152/TensileLibrary_HH_HH_HA_Bias_SAV_UA_Type_HH_HPA_Contraction_l_Alik_Bljk_Cijk_Dijk_gfx1152.dat.zlib",
@@ -1242,7 +1242,7 @@
       ],
       [
         "hipblaslt/library/gfx1152/TensileLibrary_HH_SH_HA_Bias_SAV_UA_Type_HS_HPA_Contraction_l_Ailk_Bjlk_Cijk_Dijk_gfx1152.co",
-        55253
+        55255
       ],
       [
         "hipblaslt/library/gfx1152/TensileLibrary_HH_SH_HA_Bias_SAV_UA_Type_HS_HPA_Contraction_l_Ailk_Bjlk_Cijk_Dijk_gfx1152.dat.zlib",
@@ -1250,7 +1250,7 @@
       ],
       [
         "hipblaslt/library/gfx1152/TensileLibrary_HH_SH_HA_Bias_SAV_UA_Type_HS_HPA_Contraction_l_Ailk_Bljk_Cijk_Dijk_gfx1152.co",
-        47391
+        47392
       ],
       [
         "hipblaslt/library/gfx1152/TensileLibrary_HH_SH_HA_Bias_SAV_UA_Type_HS_HPA_Contraction_l_Ailk_Bljk_Cijk_Dijk_gfx1152.dat.zlib",
@@ -1258,7 +1258,7 @@
       ],
       [
         "hipblaslt/library/gfx1152/TensileLibrary_HH_SH_HA_Bias_SAV_UA_Type_HS_HPA_Contraction_l_Alik_Bjlk_Cijk_Dijk_gfx1152.co",
-        55703
+        55702
       ],
       [
         "hipblaslt/library/gfx1152/TensileLibrary_HH_SH_HA_Bias_SAV_UA_Type_HS_HPA_Contraction_l_Alik_Bjlk_Cijk_Dijk_gfx1152.dat.zlib",
@@ -1266,7 +1266,7 @@
       ],
       [
         "hipblaslt/library/gfx1152/TensileLibrary_HH_SH_HA_Bias_SAV_UA_Type_HS_HPA_Contraction_l_Alik_Bljk_Cijk_Dijk_gfx1152.co",
-        27184
+        27180
       ],
       [
         "hipblaslt/library/gfx1152/TensileLibrary_HH_SH_HA_Bias_SAV_UA_Type_HS_HPA_Contraction_l_Alik_Bljk_Cijk_Dijk_gfx1152.dat.zlib",
@@ -1274,7 +1274,7 @@
       ],
       [
         "hipblaslt/library/gfx1152/TensileLibrary_HH_SH_HA_Bias_Type_HS_HPA_Contraction_l_Ailk_Bjlk_Cijk_Dijk_gfx1152.co",
-        20434
+        20433
       ],
       [
         "hipblaslt/library/gfx1152/TensileLibrary_HH_SH_HA_Bias_Type_HS_HPA_Contraction_l_Ailk_Bjlk_Cijk_Dijk_gfx1152.dat.zlib",
@@ -1282,7 +1282,7 @@
       ],
       [
         "hipblaslt/library/gfx1152/TensileLibrary_HH_SH_HA_Bias_Type_HS_HPA_Contraction_l_Ailk_Bljk_Cijk_Dijk_gfx1152.co",
-        17678
+        17677
       ],
       [
         "hipblaslt/library/gfx1152/TensileLibrary_HH_SH_HA_Bias_Type_HS_HPA_Contraction_l_Ailk_Bljk_Cijk_Dijk_gfx1152.dat.zlib",
@@ -1290,7 +1290,7 @@
       ],
       [
         "hipblaslt/library/gfx1152/TensileLibrary_HH_SH_HA_Bias_Type_HS_HPA_Contraction_l_Alik_Bljk_Cijk_Dijk_gfx1152.co",
-        16210
+        16207
       ],
       [
         "hipblaslt/library/gfx1152/TensileLibrary_HH_SH_HA_Bias_Type_HS_HPA_Contraction_l_Alik_Bljk_Cijk_Dijk_gfx1152.dat.zlib",
@@ -1298,7 +1298,7 @@
       ],
       [
         "hipblaslt/library/gfx1152/TensileLibrary_I8I8_I8I8_HA_SAV_UA_Type_I8I8_HPA_Contraction_l_Ailk_Bjlk_Cijk_Dijk_gfx1152.co",
-        33371
+        33370
       ],
       [
         "hipblaslt/library/gfx1152/TensileLibrary_I8I8_I8I8_HA_SAV_UA_Type_I8I8_HPA_Contraction_l_Ailk_Bjlk_Cijk_Dijk_gfx1152.dat.zlib",
@@ -1306,7 +1306,7 @@
       ],
       [
         "hipblaslt/library/gfx1152/TensileLibrary_I8I8_I8I8_HA_SAV_UA_Type_I8I8_HPA_Contraction_l_Ailk_Bljk_Cijk_Dijk_gfx1152.co",
-        38893
+        38889
       ],
       [
         "hipblaslt/library/gfx1152/TensileLibrary_I8I8_I8I8_HA_SAV_UA_Type_I8I8_HPA_Contraction_l_Ailk_Bljk_Cijk_Dijk_gfx1152.dat.zlib",
@@ -1314,7 +1314,7 @@
       ],
       [
         "hipblaslt/library/gfx1152/TensileLibrary_I8I8_I8I8_HA_SAV_UA_Type_I8I8_HPA_Contraction_l_Alik_Bjlk_Cijk_Dijk_gfx1152.co",
-        57192
+        57189
       ],
       [
         "hipblaslt/library/gfx1152/TensileLibrary_I8I8_I8I8_HA_SAV_UA_Type_I8I8_HPA_Contraction_l_Alik_Bjlk_Cijk_Dijk_gfx1152.dat.zlib",
@@ -1322,7 +1322,7 @@
       ],
       [
         "hipblaslt/library/gfx1152/TensileLibrary_I8I8_I8I8_HA_SAV_UA_Type_I8I8_HPA_Contraction_l_Alik_Bljk_Cijk_Dijk_gfx1152.co",
-        39857
+        39856
       ],
       [
         "hipblaslt/library/gfx1152/TensileLibrary_I8I8_I8I8_HA_SAV_UA_Type_I8I8_HPA_Contraction_l_Alik_Bljk_Cijk_Dijk_gfx1152.dat.zlib",
@@ -1330,7 +1330,7 @@
       ],
       [
         "hipblaslt/library/gfx1152/TensileLibrary_I8I8_II8_HA_SAV_UA_Type_I8I_HPA_Contraction_l_Ailk_Bjlk_Cijk_Dijk_gfx1152.co",
-        28183
+        28179
       ],
       [
         "hipblaslt/library/gfx1152/TensileLibrary_I8I8_II8_HA_SAV_UA_Type_I8I_HPA_Contraction_l_Ailk_Bjlk_Cijk_Dijk_gfx1152.dat.zlib",
@@ -1338,7 +1338,7 @@
       ],
       [
         "hipblaslt/library/gfx1152/TensileLibrary_I8I8_II8_HA_SAV_UA_Type_I8I_HPA_Contraction_l_Ailk_Bljk_Cijk_Dijk_gfx1152.co",
-        43371
+        43370
       ],
       [
         "hipblaslt/library/gfx1152/TensileLibrary_I8I8_II8_HA_SAV_UA_Type_I8I_HPA_Contraction_l_Ailk_Bljk_Cijk_Dijk_gfx1152.dat.zlib",
@@ -1346,7 +1346,7 @@
       ],
       [
         "hipblaslt/library/gfx1152/TensileLibrary_I8I8_II8_HA_SAV_UA_Type_I8I_HPA_Contraction_l_Alik_Bjlk_Cijk_Dijk_gfx1152.co",
-        56249
+        56248
       ],
       [
         "hipblaslt/library/gfx1152/TensileLibrary_I8I8_II8_HA_SAV_UA_Type_I8I_HPA_Contraction_l_Alik_Bjlk_Cijk_Dijk_gfx1152.dat.zlib",
@@ -1354,7 +1354,7 @@
       ],
       [
         "hipblaslt/library/gfx1152/TensileLibrary_I8I8_II8_HA_SAV_UA_Type_I8I_HPA_Contraction_l_Alik_Bljk_Cijk_Dijk_gfx1152.co",
-        34962
+        34957
       ],
       [
         "hipblaslt/library/gfx1152/TensileLibrary_I8I8_II8_HA_SAV_UA_Type_I8I_HPA_Contraction_l_Alik_Bljk_Cijk_Dijk_gfx1152.dat.zlib",
@@ -1362,7 +1362,7 @@
       ],
       [
         "hipblaslt/library/gfx1152/TensileLibrary_SS_SS_HA_Bias_SAV_UA_Type_SS_Contraction_l_Ailk_Bjlk_Cijk_Dijk_gfx1152.co",
-        15578
+        15576
       ],
       [
         "hipblaslt/library/gfx1152/TensileLibrary_SS_SS_HA_Bias_SAV_UA_Type_SS_Contraction_l_Ailk_Bjlk_Cijk_Dijk_gfx1152.dat.zlib",
@@ -1370,7 +1370,7 @@
       ],
       [
         "hipblaslt/library/gfx1152/TensileLibrary_SS_SS_HA_Bias_SAV_UA_Type_SS_Contraction_l_Ailk_Bljk_Cijk_Dijk_gfx1152.co",
-        15650
+        15649
       ],
       [
         "hipblaslt/library/gfx1152/TensileLibrary_SS_SS_HA_Bias_SAV_UA_Type_SS_Contraction_l_Ailk_Bljk_Cijk_Dijk_gfx1152.dat.zlib",
@@ -1378,7 +1378,7 @@
       ],
       [
         "hipblaslt/library/gfx1152/TensileLibrary_SS_SS_HA_Bias_SAV_UA_Type_SS_Contraction_l_Alik_Bjlk_Cijk_Dijk_gfx1152.co",
-        15650
+        15647
       ],
       [
         "hipblaslt/library/gfx1152/TensileLibrary_SS_SS_HA_Bias_SAV_UA_Type_SS_Contraction_l_Alik_Bjlk_Cijk_Dijk_gfx1152.dat.zlib",
@@ -1386,7 +1386,7 @@
       ],
       [
         "hipblaslt/library/gfx1152/TensileLibrary_SS_SS_HA_Bias_SAV_UA_Type_SS_Contraction_l_Alik_Bljk_Cijk_Dijk_gfx1152.co",
-        15479
+        15478
       ],
       [
         "hipblaslt/library/gfx1152/TensileLibrary_SS_SS_HA_Bias_SAV_UA_Type_SS_Contraction_l_Alik_Bljk_Cijk_Dijk_gfx1152.dat.zlib",
@@ -1418,7 +1418,7 @@
       ],
       [
         "rocblas/library/gfx1152/Kernels.so-000-gfx1152.hsaco",
-        234616
+        234104
       ],
       [
         "rocblas/library/gfx1152/TensileLibrary_Type_4xi8I_HPA_Contraction_l_Ailk_Bjlk_Cijk_Dijk_fallback_gfx1152.dat",
@@ -1462,7 +1462,7 @@
       ],
       [
         "rocblas/library/gfx1152/TensileLibrary_Type_BB_HPA_Contraction_l_Ailk_Bjlk_Cijk_Dijk_gfx1152.co",
-        158878
+        158877
       ],
       [
         "rocblas/library/gfx1152/TensileLibrary_Type_BB_HPA_Contraction_l_Ailk_Bjlk_Cijk_Dijk_gfx1152.dat",
@@ -1478,7 +1478,7 @@
       ],
       [
         "rocblas/library/gfx1152/TensileLibrary_Type_BB_HPA_Contraction_l_Ailk_Bljk_Cijk_Dijk_gfx1152.co",
-        104687
+        104689
       ],
       [
         "rocblas/library/gfx1152/TensileLibrary_Type_BB_HPA_Contraction_l_Ailk_Bljk_Cijk_Dijk_gfx1152.dat",
@@ -1490,11 +1490,11 @@
       ],
       [
         "rocblas/library/gfx1152/TensileLibrary_Type_BB_HPA_Contraction_l_Alik_Bjlk_Cijk_Dijk_fallback_gfx1152.hsaco",
-        186016
+        185504
       ],
       [
         "rocblas/library/gfx1152/TensileLibrary_Type_BB_HPA_Contraction_l_Alik_Bjlk_Cijk_Dijk_gfx1152.co",
-        182454
+        182451
       ],
       [
         "rocblas/library/gfx1152/TensileLibrary_Type_BB_HPA_Contraction_l_Alik_Bjlk_Cijk_Dijk_gfx1152.dat",
@@ -1510,7 +1510,7 @@
       ],
       [
         "rocblas/library/gfx1152/TensileLibrary_Type_BB_HPA_Contraction_l_Alik_Bljk_Cijk_Dijk_gfx1152.co",
-        75826
+        75781
       ],
       [
         "rocblas/library/gfx1152/TensileLibrary_Type_BB_HPA_Contraction_l_Alik_Bljk_Cijk_Dijk_gfx1152.dat",
@@ -1522,7 +1522,7 @@
       ],
       [
         "rocblas/library/gfx1152/TensileLibrary_Type_BS_HPA_Contraction_l_Ailk_Bjlk_Cijk_Dijk_fallback_gfx1152.hsaco",
-        452280
+        452024
       ],
       [
         "rocblas/library/gfx1152/TensileLibrary_Type_BS_HPA_Contraction_l_Ailk_Bljk_Cijk_Dijk_fallback_gfx1152.dat",
@@ -1530,7 +1530,7 @@
       ],
       [
         "rocblas/library/gfx1152/TensileLibrary_Type_BS_HPA_Contraction_l_Ailk_Bljk_Cijk_Dijk_fallback_gfx1152.hsaco",
-        251928
+        251416
       ],
       [
         "rocblas/library/gfx1152/TensileLibrary_Type_BS_HPA_Contraction_l_Alik_Bjlk_Cijk_Dijk_fallback_gfx1152.dat",
@@ -1538,7 +1538,7 @@
       ],
       [
         "rocblas/library/gfx1152/TensileLibrary_Type_BS_HPA_Contraction_l_Alik_Bjlk_Cijk_Dijk_fallback_gfx1152.hsaco",
-        82416
+        82160
       ],
       [
         "rocblas/library/gfx1152/TensileLibrary_Type_BS_HPA_Contraction_l_Alik_Bljk_Cijk_Dijk_fallback_gfx1152.dat",
@@ -1570,7 +1570,7 @@
       ],
       [
         "rocblas/library/gfx1152/TensileLibrary_Type_CC_Contraction_l_Ailk_Bljk_Cijk_Dijk_fallback_gfx1152.hsaco",
-        43960
+        43448
       ],
       [
         "rocblas/library/gfx1152/TensileLibrary_Type_CC_Contraction_l_AlikC_BjlkC_Cijk_Dijk_fallback_gfx1152.dat",
@@ -1586,7 +1586,7 @@
       ],
       [
         "rocblas/library/gfx1152/TensileLibrary_Type_CC_Contraction_l_AlikC_Bjlk_Cijk_Dijk_fallback_gfx1152.hsaco",
-        44224
+        43712
       ],
       [
         "rocblas/library/gfx1152/TensileLibrary_Type_CC_Contraction_l_AlikC_Bljk_Cijk_Dijk_fallback_gfx1152.dat",
@@ -1662,7 +1662,7 @@
       ],
       [
         "rocblas/library/gfx1152/TensileLibrary_Type_HH_Contraction_l_Ailk_Bjlk_Cijk_Dijk_gfx1152.co",
-        174309
+        174334
       ],
       [
         "rocblas/library/gfx1152/TensileLibrary_Type_HH_Contraction_l_Ailk_Bjlk_Cijk_Dijk_gfx1152.dat",
@@ -1674,11 +1674,11 @@
       ],
       [
         "rocblas/library/gfx1152/TensileLibrary_Type_HH_Contraction_l_Ailk_Bljk_Cijk_Dijk_fallback_gfx1152.hsaco",
-        90024
+        89768
       ],
       [
         "rocblas/library/gfx1152/TensileLibrary_Type_HH_Contraction_l_Ailk_Bljk_Cijk_Dijk_gfx1152.co",
-        148793
+        148795
       ],
       [
         "rocblas/library/gfx1152/TensileLibrary_Type_HH_Contraction_l_Ailk_Bljk_Cijk_Dijk_gfx1152.dat",
@@ -1694,7 +1694,7 @@
       ],
       [
         "rocblas/library/gfx1152/TensileLibrary_Type_HH_Contraction_l_Alik_Bjlk_Cijk_Dijk_gfx1152.co",
-        146906
+        146907
       ],
       [
         "rocblas/library/gfx1152/TensileLibrary_Type_HH_Contraction_l_Alik_Bjlk_Cijk_Dijk_gfx1152.dat",
@@ -1726,7 +1726,7 @@
       ],
       [
         "rocblas/library/gfx1152/TensileLibrary_Type_HH_HPA_Contraction_l_Ailk_Bjlk_Cijk_Dijk_gfx1152.co",
-        102196
+        102197
       ],
       [
         "rocblas/library/gfx1152/TensileLibrary_Type_HH_HPA_Contraction_l_Ailk_Bjlk_Cijk_Dijk_gfx1152.dat",
@@ -1754,11 +1754,11 @@
       ],
       [
         "rocblas/library/gfx1152/TensileLibrary_Type_HH_HPA_Contraction_l_Alik_Bjlk_Cijk_Dijk_fallback_gfx1152.hsaco",
-        107456
+        107200
       ],
       [
         "rocblas/library/gfx1152/TensileLibrary_Type_HH_HPA_Contraction_l_Alik_Bjlk_Cijk_Dijk_gfx1152.co",
-        139985
+        139981
       ],
       [
         "rocblas/library/gfx1152/TensileLibrary_Type_HH_HPA_Contraction_l_Alik_Bjlk_Cijk_Dijk_gfx1152.dat",
@@ -1774,7 +1774,7 @@
       ],
       [
         "rocblas/library/gfx1152/TensileLibrary_Type_HH_HPA_Contraction_l_Alik_Bljk_Cijk_Dijk_gfx1152.co",
-        96107
+        96108
       ],
       [
         "rocblas/library/gfx1152/TensileLibrary_Type_HH_HPA_Contraction_l_Alik_Bljk_Cijk_Dijk_gfx1152.dat",
@@ -1794,7 +1794,7 @@
       ],
       [
         "rocblas/library/gfx1152/TensileLibrary_Type_HS_HPA_Contraction_l_Ailk_Bljk_Cijk_Dijk_fallback_gfx1152.hsaco",
-        209424
+        209168
       ],
       [
         "rocblas/library/gfx1152/TensileLibrary_Type_HS_HPA_Contraction_l_Alik_Bjlk_Cijk_Dijk_fallback_gfx1152.dat",
@@ -1818,11 +1818,11 @@
       ],
       [
         "rocblas/library/gfx1152/TensileLibrary_Type_I8I_HPA_Contraction_l_Ailk_Bjlk_Cijk_Dijk_fallback_gfx1152.hsaco",
-        507504
+        507248
       ],
       [
         "rocblas/library/gfx1152/TensileLibrary_Type_I8I_HPA_Contraction_l_Ailk_Bjlk_Cijk_Dijk_gfx1152.co",
-        241945
+        241940
       ],
       [
         "rocblas/library/gfx1152/TensileLibrary_Type_I8I_HPA_Contraction_l_Ailk_Bjlk_Cijk_Dijk_gfx1152.dat",
@@ -1834,7 +1834,7 @@
       ],
       [
         "rocblas/library/gfx1152/TensileLibrary_Type_I8I_HPA_Contraction_l_Ailk_Bljk_Cijk_Dijk_fallback_gfx1152.hsaco",
-        347488
+        346976
       ],
       [
         "rocblas/library/gfx1152/TensileLibrary_Type_I8I_HPA_Contraction_l_Ailk_Bljk_Cijk_Dijk_gfx1152.co",
@@ -1850,7 +1850,7 @@
       ],
       [
         "rocblas/library/gfx1152/TensileLibrary_Type_I8I_HPA_Contraction_l_Alik_Bjlk_Cijk_Dijk_fallback_gfx1152.hsaco",
-        482400
+        481376
       ],
       [
         "rocblas/library/gfx1152/TensileLibrary_Type_I8I_HPA_Contraction_l_Alik_Bjlk_Cijk_Dijk_gfx1152.co",
@@ -1870,7 +1870,7 @@
       ],
       [
         "rocblas/library/gfx1152/TensileLibrary_Type_I8I_HPA_Contraction_l_Alik_Bljk_Cijk_Dijk_gfx1152.co",
-        125014
+        125012
       ],
       [
         "rocblas/library/gfx1152/TensileLibrary_Type_I8I_HPA_Contraction_l_Alik_Bljk_Cijk_Dijk_gfx1152.dat",
@@ -1886,7 +1886,7 @@
       ],
       [
         "rocblas/library/gfx1152/TensileLibrary_Type_SS_Contraction_l_Ailk_Bjlk_Cijk_Dijk_gfx1152.co",
-        4016
+        4011
       ],
       [
         "rocblas/library/gfx1152/TensileLibrary_Type_SS_Contraction_l_Ailk_Bjlk_Cijk_Dijk_gfx1152.dat",
@@ -1902,7 +1902,7 @@
       ],
       [
         "rocblas/library/gfx1152/TensileLibrary_Type_SS_Contraction_l_Ailk_Bljk_Cijk_Dijk_gfx1152.co",
-        4019
+        4015
       ],
       [
         "rocblas/library/gfx1152/TensileLibrary_Type_SS_Contraction_l_Ailk_Bljk_Cijk_Dijk_gfx1152.dat",
@@ -1918,7 +1918,7 @@
       ],
       [
         "rocblas/library/gfx1152/TensileLibrary_Type_SS_Contraction_l_Alik_Bjlk_Cijk_Dijk_gfx1152.co",
-        4019
+        4018
       ],
       [
         "rocblas/library/gfx1152/TensileLibrary_Type_SS_Contraction_l_Alik_Bjlk_Cijk_Dijk_gfx1152.dat",
@@ -1934,7 +1934,7 @@
       ],
       [
         "rocblas/library/gfx1152/TensileLibrary_Type_SS_Contraction_l_Alik_Bljk_Cijk_Dijk_gfx1152.co",
-        4030
+        4029
       ],
       [
         "rocblas/library/gfx1152/TensileLibrary_Type_SS_Contraction_l_Alik_Bljk_Cijk_Dijk_gfx1152.dat",
